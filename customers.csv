@@ -1,0 +1,4 @@
+user_id,name,email,phone,city,signup_date
+1,Rahul M,"rahul@example.com",9876543210,Bengaluru,2023-01-10
+2,Anita S,"anita@example.com",9876543211,Mumbai,2023-02-18
+3,Kiran P,"kiran@example.com",9876543212,Chennai,2023-03-20

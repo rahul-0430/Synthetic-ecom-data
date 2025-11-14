@@ -1,0 +1,4 @@
+payment_id,order_id,payment_method,amount,status,payment_date
+9001,5001,UPI,2598,Success,2024-09-01
+9002,5002,Credit Card,599,Success,2024-09-02
+9003,5003,UPI,349,Pending,2024-09-05

@@ -1,0 +1,5 @@
+order_id,user_id,order_date,total_amount,status
+5001,1,2024-09-01,2598,Delivered
+5002,2,2024-09-02,599,Shipped
+5003,3,2024-09-05,349,Pending
+

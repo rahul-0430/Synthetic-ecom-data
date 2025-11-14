@@ -1,0 +1,6 @@
+order_item_id,order_id,product_id,quantity,price
+1,5001,102,1,1999
+2,5001,101,1,599
+3,5002,101,1,599
+4,5003,103,1,349
+
